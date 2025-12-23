@@ -1,2 +1,2 @@
 # CTGANAnalysis
-In this paper, classmates and I analyze the impact of class imbalance ratios of training data for CTGAN and synthetic data permutation on downstream synthetic data utility
+In this paper, classmates and I analyze the impact of class imbalance ratios of training data for CTGAN and synthetic data permutation on downstream synthetic data utility. We wrote this paper for our StatsC161 class, which serves as a second undergraduate class in Machine Learning. As a current Master's student, the depth of analysis and level of experimental control is much stronger in my ongoing research projects and papers, but I still find the results of this project interesting, so I keep it here for reference.
